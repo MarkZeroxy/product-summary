@@ -1,0 +1,170 @@
+/* 
+## Colors
+
+### Primary
+
+- Blue 100: hsl(225, 100%, 94%)
+- Blue 700: hsl(245, 75%, 52%)
+
+### Neutral
+
+- Blue 50: hsl(225, 100%, 98%)
+- Gray 600: hsl(224, 23%, 55%)
+- Blue 950: hsl(223, 47%, 23%)
+*/
+
+@import url("https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&display=swap");
+
+
+body {
+    margin: 0;
+    background-color: hsl(225, 100%, 94%);    
+}
+* {
+    font-family: "Red Hat Display", sans-serif;
+}
+.background {
+    background-image: url("./images/pattern-background-desktop.svg");
+    background-repeat: no-repeat;
+    background-size: 100% 60%;     
+    background-position: top center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white ;
+    text-align: center;
+    height: 700px;
+    width: 450px;
+    border-radius: 30px;
+    box-shadow: hsl(227, 32%, 65%) 0 10px 35px 0.1px ;
+    margin: 30px 5px;
+    
+}
+.banner {
+    width: 100%;
+    object-fit: contain;
+    border-top-right-radius: 30px;
+    border-top-left-radius: 30px;
+    
+    
+}
+summary {
+  width: 80%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 20px 0px
+  
+  
+}
+h1 {
+  color: hsl(223, 47%, 23%);
+  font-weight: 900;
+  font-size: 1.8em;
+  
+}
+.description {
+  line-height: 1.7;
+  margin-top: -10px;
+  color: rgb(129, 138, 150);
+  font-weight: 700;
+}
+
+h1, p {
+  margin: 0;
+}
+
+.plan {
+  background-color: hsl(225, 100%, 98%);
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  border-radius: 15px;
+  flex-wrap: wrap;
+  
+}
+
+.plan-details {
+  display: flex;
+  align-items: center;
+  gap: 20px; 
+}
+
+.plan-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px; 
+}
+
+.plan-info p {
+  margin: 0; 
+}
+
+.plan-name {
+  font-size: clamp(13px, 2vw, 16px);
+  font-weight: 900;
+  color: hsl(229, 29%, 25%);
+}
+
+.plan-price {
+  color: rgb(115, 113, 148);
+  font-size: clamp(13px, 2vw, 16px);
+}
+.plan button {
+    border: none;
+    outline: none;
+    background: none;
+    color: hsl(245, 75%, 52%);
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: clamp(13px, 2vw, 16px);
+    transition: 0.5s ease-in-out;
+
+}
+.payment-button {
+  padding: 15px;
+  background-color: hsl(245, 75%, 52%);
+  width: 100%;
+  color: white;
+  border-radius: 10px;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 100%;
+  transition: 0.2s ease-in-out;
+}
+.cancel-button{
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: rgb(137, 144, 153);
+  font-weight: 900;
+  transition: 0.2s ease-in-out;
+}
+/* HOVER */
+.payment-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 38, 255, 0.5);
+}
+.cancel-button:hover {
+  color: grey;
+  scale: 1.2;
+}
+.plan button:hover {
+  color: rgb(35, 35, 77);
+}
+
+
